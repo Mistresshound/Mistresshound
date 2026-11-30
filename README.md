@@ -12,6 +12,10 @@
 
 [![GITHUB](https://img.shields.io/badge/GITHUB-%40Mistresshound-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mistresshound) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TheAMHayes2016@outlook.com)
 
+<br>
+
+<img src="[https://raw.githubusercontent.com/Mistresshound/Mistresshound/main/okina_ascii_clear.gif](https://github.com/Mistresshound/Mistresshound/blob/main/okina_ascii_clear.gif)" width="500" alt="Okina Matara typing at a computer"/>
+
 </div>
 
 ---
