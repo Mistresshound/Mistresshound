@@ -14,7 +14,7 @@
 
 <br>
 
-<img src="[https://raw.githubusercontent.com/Mistresshound/Mistresshound/main/okina_ascii_clear.gif](https://github.com/Mistresshound/Mistresshound/blob/main/okina_ascii_clear.gif)" width="500" alt="Okina Matara typing at a computer"/>
+<img src="./okina_ascii_clear.gif" width="500" alt="Okina Matara typing at a computer"/>
 
 </div>
 
