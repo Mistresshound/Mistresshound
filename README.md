@@ -40,6 +40,7 @@
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
 | Configure Printers and External Devices | Learned to create a local printer, share it to a network, and then create and share a printer to a domain | ✅ Complete | — |
+| Use Operating System Tools and Features | Learned to use a variety of common Windows tools and features such as Windows Administrative Tools and Computer Management interfaces, Task Scheduler, Local Group Policy. Aswell as learning how to check the system for memory issues, reviewing effective permissions, configuring Windows File History, and how to perform a backup. | ✅ Complete | — |
 | Perform a Clean Installation of Windows 10 | Installed Windows 10 to a Virtual Machine | ✅ Complete | — |
 | Perform Network Troubleshooting | troubleshooted various network communication issues using Event Viewer, Windows Network Diagnostics, Ping, and Resource Monitor. | ✅ Complete | — |
 | Perform Network Analysis | learned how to evaluate network speeds and discover information about systems within a network. Using NMap scans to identify open ports, determine operating systems, and discover active services. | ✅ Complete | — |
@@ -48,7 +49,6 @@
 | Introduction to the AWS Cloud | Learned how AWS Cloud Service Provider provides cloud services such as Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Database as a Service (DBaaS). | ✅ Complete | — |
 | AI in the IT Industry: Automating and Optimizing IT Operations | Used Mircosoft's AI to learn how AI can be applied within IT operations through hands-on practice to discuss challenges related to data security, employee training, and change management. | ✅ Complete | — |
 | Create a Basic Script in Windows PowerShell | Generated reports by using Windows PowerShell to retrieve the top processes consuming memory from one or more computers by working set and modifing the script to use parameters from the command line for the values that will change each time the script is run. | ✅ Complete | — |
-| Use Operating System Tools and Features | Learned to use a variety of common Windows tools and features such as Windows Administrative Tools and Computer Management interfaces, Task Scheduler, Local Group Policy. Aswell as learning how to check the system for memory issues, reviewing effective permissions, configuring Windows File History, and how to perform a backup. | ✅ Complete | — |
 
 </details>
 
