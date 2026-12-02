@@ -43,7 +43,7 @@
 
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
-| Configure Printers and External Devices | Learned to create a local printer, share it to a network, and then create and share a printer to a domain | ✅ Complete | (Link)[https://drive.google.com/file/d/1X4Rql8L9H4aR5UNJpFDIFGTzlSC7nwCN/view?usp=sharing] |
+| Configure Printers and External Devices | Learned to create a local printer, share it to a network, and then create and share a printer to a domain | ✅ Complete | ![Link](https://drive.google.com/file/d/1X4Rql8L9H4aR5UNJpFDIFGTzlSC7nwCN/view?usp=sharing) |
 | Use Operating System Tools and Features | Learned to use a variety of common Windows tools and features such as Windows Administrative Tools and Computer Management interfaces, Task Scheduler, Local Group Policy. Aswell as learning how to check the system for memory issues, reviewing effective permissions, configuring Windows File History, and how to perform a backup. | ✅ Complete | — |
 | Perform a Clean Installation of Windows 10 | Installed Windows 10 to a Virtual Machine | ✅ Complete | — |
 | Perform Network Troubleshooting | troubleshooted various network communication issues using Event Viewer, Windows Network Diagnostics, Ping, and Resource Monitor. | ✅ Complete | — |
