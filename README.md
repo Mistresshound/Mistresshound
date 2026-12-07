@@ -6,7 +6,7 @@
 
 # Hi there, I'm Alexander (Alex) Hayes
 
-**Alexander (Alex) Hayes**
+**Alex Hayes**
 
 *ITSA Student*
 
