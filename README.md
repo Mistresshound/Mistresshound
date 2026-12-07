@@ -98,6 +98,12 @@
 
 ---
 
+I also started this pet project!
+
+[Miyu-AI](https://github.com/Mistresshound/Miyu-AI) 
+
+---
+
 <div align="center">
 <sub>Built with the <a href="https://mycceducation.azurewebsites.net">MyComputer Career Digital Portfolio Builder</a> · ITSA Program</sub>
 </div>
