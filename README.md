@@ -4,7 +4,7 @@
 
 <img src="https://github.com/Mistresshound.png" width="150" style="border-radius:50%;border:4px solid #8250df"/>
 
-# Hi there, I'm Alexander (Alex) Hayes
+# Hi there, I'm Alex Hayes
 
 **Alex Hayes**
 
